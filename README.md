@@ -6,7 +6,7 @@
 
 ปี 2099 กลางกรุงเทพฯ ที่จมอยู่ใต้ฝน เสียงวิทยุจากชั้นใต้ดินเรียกชื่อคุณ ทั้งที่ช่องสัญญาณนั้นเงียบมาเก้าปีแล้ว ตามเสียงไปให้ถึงประตูมิติบานแรก แล้วค้นหาว่าเกิดอะไรขึ้นในการทดลองของ NOVA
 
-### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-1.0.0.msi)　·　[เปิดคู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
+### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-1.0.0.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
 
 | เลือกดาวน์โหลด | ขนาด | เหมาะสำหรับ |
 | --- | ---: | --- |
@@ -15,6 +15,28 @@
 | [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-Guide-TH.html) | 4.2 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
 
 > เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.0) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/SHA256SUMS.txt) ก่อนเปิด
+
+## ภาพจากเกม
+
+[![ประตูมิติสีฟ้าเปิดอยู่หน้าแกนพลังงานสีส้มในด่านหัวใจใต้เมือง](media/scenes/rift.jpg)](media/scenes/rift.jpg?raw=true)
+
+**หัวใจใต้เมือง · ด่าน 10** เมื่อบอสล้มลง ประตูมิติสีฟ้าจะเปิดขึ้นตรงหน้าแกนพลังงาน ก้าวผ่านประตูเพื่อปลดล็อกหุ่นยนต์ AX–09 และเดินทางสู่บทต่อไป
+
+| 01 · แยกกลางฝน | 51 · ป่าหมอก |
+| :---: | :---: |
+| [![ผู้ติดเชื้อตาแดงใต้รางรถไฟฟ้า](media/scenes/walker.jpg)](media/scenes/walker.jpg?raw=true) | [![เถาวัลย์และเรือนยอดไม้ในหมอกสีเขียว](media/scenes/forest.jpg)](media/scenes/forest.jpg?raw=true) |
+
+| 31 · เรดาร์ขั้วโลก | 41 · เตาเผาชั้นนอก |
+| :---: | :---: |
+| [![จานเรดาร์ท่ามกลางยอดน้ำแข็งและหิมะ](media/scenes/arctic.jpg)](media/scenes/arctic.jpg?raw=true) | [![ผู้ติดเชื้อสวมเกราะใต้แสงสีส้มจากเตาเผา](media/scenes/furnace.jpg)](media/scenes/furnace.jpg?raw=true) |
+
+| ภารกิจทีม · วัดอรุณ | ภารกิจทีม · ปราสาทฮิเมจิ |
+| :---: | :---: |
+| [![พระปรางค์วัดอรุณและลานภารกิจริมแม่น้ำยามเย็น](media/scenes/arun.jpg)](media/scenes/arun.jpg?raw=true) | [![ปราสาทสีขาวท่ามกลางสายฝน](media/scenes/himeji.jpg)](media/scenes/himeji.jpg?raw=true) |
+
+**[ดูภาพทั้ง 30 ภาพ พร้อมสนามทีมครบ 11 แห่ง →](GALLERY.md)**
+
+*ภาพชุดนี้ใช้กล้องอิสระในฉากจริงของเกมและซ่อนแถบข้อมูล คลิกภาพเพื่อดูขนาดเต็ม*
 
 ## เลือกทางเข้าด่านแรก
 
