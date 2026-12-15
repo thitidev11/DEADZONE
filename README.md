@@ -2,19 +2,25 @@
 
 # DEADZONE
 
-**เกม FPS ภาษาไทย · Windows x64 · เล่นฟรี · รุ่น 1.0.0**
+**เกม FPS ภาษาไทย · Windows x64 · เล่นฟรี · รุ่น 1.0.1**
 
 ปี 2099 กลางกรุงเทพฯ ที่จมอยู่ใต้ฝน เสียงวิทยุจากชั้นใต้ดินเรียกชื่อคุณ ทั้งที่ช่องสัญญาณนั้นเงียบมาเก้าปีแล้ว ตามเสียงไปให้ถึงประตูมิติบานแรก แล้วค้นหาว่าเกิดอะไรขึ้นในการทดลองของ NOVA
 
-### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-1.0.0.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
+### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
 
 | เลือกดาวน์โหลด | ขนาด | เหมาะสำหรับ |
 | --- | ---: | --- |
-| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-1.0.0.msi) | 27.8 MiB | ผู้เล่นทั่วไป มีทางลัด ตัวเปิดห้อง LAN และคู่มือ |
-| [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-LAN-1.0.0.zip) | 28.2 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
-| [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/DEADZONE-Guide-TH.html) | 4.2 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
+| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi) | 27.9 MiB | ผู้เล่นทั่วไป มีทางลัด ตัวเปิดห้อง LAN และคู่มือ |
+| [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-LAN-1.0.1.zip) | 28.2 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
+| [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-Guide-TH.html) | 4.2 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
 
-> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.0) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.0/SHA256SUMS.txt) ก่อนเปิด
+> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.1) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/SHA256SUMS.txt) ก่อนเปิด
+
+## อัปเดตจากในเกม
+
+**ผู้เล่น Windows รุ่น 1.0.0** ปิดเกมแล้วติดตั้ง [รุ่น 1.0.1](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi) ทับครั้งเดียวด้วยบัญชีเดิม เซฟและทางลัดยังอยู่ที่เดิม
+
+ตั้งแต่ 1.0.1 เกมจะตรวจรุ่นใหม่เมื่อเปิด หรือกด **ตรวจอัปเดต** มุมขวาบนได้เอง เมื่อมีรุ่นใหม่ให้เลือก **ดาวน์โหลดอัปเดต → ปิดเกมและติดตั้ง** แล้วเปิดทางลัดเดิมหลังติดตั้งเสร็จ [ดูขั้นตอนและวิธีปิดการตรวจอัตโนมัติ](INSTALL.md)
 
 ## ภาพจากเกม
 
