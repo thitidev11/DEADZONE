@@ -4,6 +4,8 @@
 
 **เกม FPS ภาษาไทย · Windows x64 · เล่นฟรี · รุ่น 1.0.1**
 
+[หน้าเกมและตัวอย่าง 15 วินาที](https://thitidev11.github.io/DEADZONE/)　·　[ดูบน YouTube Shorts](https://youtube.com/shorts/yelLu3JyXuo)　·　[ดูบน Facebook Reels](https://www.facebook.com/reel/1804885297270650/)
+
 ปี 2099 กลางกรุงเทพฯ ที่จมอยู่ใต้ฝน เสียงวิทยุจากชั้นใต้ดินเรียกชื่อคุณ ทั้งที่ช่องสัญญาณนั้นเงียบมาเก้าปีแล้ว ตามเสียงไปให้ถึงประตูมิติบานแรก แล้วค้นหาว่าเกิดอะไรขึ้นในการทดลองของ NOVA
 
 ### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
