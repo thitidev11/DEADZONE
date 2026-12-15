@@ -2,27 +2,38 @@
 
 # DEADZONE
 
-**เกม FPS ภาษาไทย · Windows x64 · เล่นฟรี · รุ่น 1.0.1**
+**เกม FPS ภาษาไทย · Windows x64 · เล่นฟรี · รุ่น 1.0.2**
 
 [หน้าเกมและตัวอย่าง 15 วินาที](https://thitidev11.github.io/DEADZONE/)　·　[ดูบน YouTube Shorts](https://youtube.com/shorts/yelLu3JyXuo)　·　[ดูบน Facebook Reels](https://www.facebook.com/reel/1804885297270650/)
 
 ปี 2099 กลางกรุงเทพฯ ที่จมอยู่ใต้ฝน เสียงวิทยุจากชั้นใต้ดินเรียกชื่อคุณ ทั้งที่ช่องสัญญาณนั้นเงียบมาเก้าปีแล้ว ตามเสียงไปให้ถึงประตูมิติบานแรก แล้วค้นหาว่าเกิดอะไรขึ้นในการทดลองของ NOVA
 
-### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
+### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/DEADZONE-1.0.2.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
 
 | เลือกดาวน์โหลด | ขนาด | เหมาะสำหรับ |
 | --- | ---: | --- |
-| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi) | 27.9 MiB | ผู้เล่นทั่วไป มีทางลัด ตัวเปิดห้อง LAN และคู่มือ |
-| [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-LAN-1.0.1.zip) | 28.2 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
-| [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-Guide-TH.html) | 4.2 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
+| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/DEADZONE-1.0.2.msi) | 28.0 MiB | ผู้เล่นทั่วไป มีทางลัด ตัวเปิดห้อง LAN และคู่มือ |
+| [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/DEADZONE-LAN-1.0.2.zip) | 28.4 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
+| [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/DEADZONE-Guide-TH.html) | 4.4 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
 
-> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.1) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/SHA256SUMS.txt) ก่อนเปิด
+> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.2) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/SHA256SUMS.txt) ก่อนเปิด
+
+## มีอะไรใหม่ใน 1.0.2
+
+- กด **F** หันกลับ **M** ดูแผนที่ และ **Page Up / Page Down** ปรับความไวเมาส์ระหว่างเล่น
+- กด **Shift** เดินเงียบทุกโหมด **Space** กระโดด และ **I** เปิดร้านแทนปุ่มเดิม
+- ผู้ถือรีเลย์เลือกช่อง **6** แล้วคลิกซ้ายค้างที่จุดภารกิจ ฝ่ายรับใช้ **E** ค้างเพื่อตัดสัญญาณ
+- ใน LAN กด **Enter** พิมพ์แชต **F2 / F3** สลับช่อง และ **Z / X / C** ส่งข้อความวิทยุ
+
+ดู[ตารางปุ่มตามโหมดและภาพตัวอย่าง](PLAY.md) หรือ[วิธีเปิดห้องกับเพื่อน](LAN.md)
 
 ## อัปเดตจากในเกม
 
-**ผู้เล่น Windows รุ่น 1.0.0** ปิดเกมแล้วติดตั้ง [รุ่น 1.0.1](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.1/DEADZONE-1.0.1.msi) ทับครั้งเดียวด้วยบัญชีเดิม เซฟและทางลัดยังอยู่ที่เดิม
+**ผู้เล่น Windows รุ่น 1.0.1** เปิดเกมแล้วกด **ตรวจอัปเดต → ดาวน์โหลดอัปเดต → ปิดเกมและติดตั้ง** เปิดทางลัดเดิม แล้วดูว่าใต้โลโก้ขึ้น **v1.0.2**
 
-ตั้งแต่ 1.0.1 เกมจะตรวจรุ่นใหม่เมื่อเปิด หรือกด **ตรวจอัปเดต** มุมขวาบนได้เอง เมื่อมีรุ่นใหม่ให้เลือก **ดาวน์โหลดอัปเดต → ปิดเกมและติดตั้ง** แล้วเปิดทางลัดเดิมหลังติดตั้งเสร็จ [ดูขั้นตอนและวิธีปิดการตรวจอัตโนมัติ](INSTALL.md)
+**ผู้เล่น Windows รุ่น 1.0.0** ปิดเกมแล้วติดตั้ง [รุ่น 1.0.2](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/DEADZONE-1.0.2.msi) ทับครั้งเดียวด้วยบัญชีเดิม เซฟและทางลัดยังอยู่ที่เดิม
+
+**ผู้เปิดห้องจาก ZIP** หยุดเซิร์ฟเวอร์เดิม แตก ZIP ชุดใหม่ให้ครบ แล้วเปิด **Play-LAN.cmd** ให้เพื่อนรีเฟรชหน้าเกม [ดูขั้นตอนการอัปเดตแต่ละแบบ](INSTALL.md)
 
 ## ภาพจากเกม
 
@@ -62,7 +73,7 @@
 ## เริ่มเล่นในสามขั้นตอน
 
 1. [ตรวจสเปกและติดตั้ง](INSTALL.md) เปิด **DEADZONE** จากเมนู Start กดรูปดินสอตั้งชื่อ แล้วเลือกตัวละครที่หน้าแรก
-2. เริ่ม **เนื้อเรื่อง** ที่ระดับ Easy กด **W A S D** หรือปุ่มลูกศรเพื่อเดิน ใช้เมาส์หมุนกล้อง กด **Backspace** กระโดด **B** เปิดร้าน และ **Tab ค้าง** เพื่อดูสถิติ
+2. เริ่ม **เนื้อเรื่อง** ที่ระดับ Easy กด **W A S D** หรือปุ่มลูกศรเพื่อเดิน ใช้เมาส์หมุนกล้อง กด **Space** กระโดด **I** เปิดร้าน และ **Tab ค้าง** เพื่อดูสถิติ
 3. ทำภารกิจให้ครบ เดินเข้าประตูมิติหรือกด **E ค้าง** รอหน้าสรุปรางวัลเพื่อบันทึกด่าน ก่อนกดเดินทางต่อ
 
 **สเปกขั้นต่ำที่ประเมิน** สำหรับเริ่มลองที่ 720p คือ Windows 11 x64, CPU 4 คอร์, RAM 8 GB, กราฟิกที่รองรับ WebGL 2 และพื้นที่ว่าง 1 GB รุ่นติดตั้งใช้ WebView2 Runtime เฉพาะเครื่องที่เปิดห้อง LAN ต้องมี Node.js เพิ่ม ดู[สเปกเต็มและเครื่องที่ทดสอบ](INSTALL.md) ก่อนดาวน์โหลด
