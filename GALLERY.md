@@ -1,6 +1,6 @@
 # DEADZONE · ภาพจากเกม
 
-[หน้าเกม](README.md)　/　[ดาวน์โหลด 1.0.2](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.2)　/　[คู่มือผู้เล่น](PLAY.md)　/　[สนามทีมทั้ง 11 แห่ง](#team)
+[หน้าเกม](README.md)　/　[ดาวน์โหลด 1.0.3](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3)　/　[คู่มือผู้เล่น](PLAY.md)　/　[สนามทีมทั้ง 11 แห่ง](#team)
 
 [![ผู้ติดเชื้อวิ่งข้ามถนนใต้ป้ายแยกกลางฝน](media/scenes/arrival.jpg)](media/scenes/arrival.jpg?raw=true)
 
@@ -98,4 +98,4 @@
 
 **กลับมาที่แยกกลางฝนพร้อมมะลิ** เมื่อถึง STORY LV 10 จะมีคู่หูตัวแรกคอยฟื้นพลังให้ระหว่างทาง [ดูวิธีเลือกคู่หูและใช้สกิล](PLAY.md)
 
-[ดาวน์โหลด DEADZONE](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.2)　·　[วิธีติดตั้ง](INSTALL.md)　·　[เครดิตภาพและโมเดล](THIRD-PARTY.md)　·　[© 2026 Thitidev](LICENSE)
+[ดาวน์โหลด DEADZONE](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3)　·　[วิธีติดตั้ง](INSTALL.md)　·　[เครดิตภาพและโมเดล](THIRD-PARTY.md)　·　[© 2026 Thitidev](LICENSE)

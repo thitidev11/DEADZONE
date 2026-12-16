@@ -34,7 +34,21 @@ dialog{width:max-content;max-width:94vw;padding:0;border:none;overflow:visible;b
 @media(max-width:700px){body{font-size:16px}.wrap{width:90%}header{height:62px}.brand{font-size:18px;gap:7px}.brand img{width:32px}.nav{gap:17px;font-size:15px}.nav a:first-child,.nav a:nth-child(2){display:none}.share{padding:6px 11px;gap:6px}.hero{min-height:0}.hero:before{background-size:auto clamp(395px,107vw,575px);background-position:75% top}.hero:after{background:linear-gradient(0deg,var(--ink) 0%,transparent 28%),linear-gradient(180deg,#061013b3,transparent 14%,transparent 30%,var(--ink) 66%)}.copy{padding:clamp(189px,53vw,330px) 0 16px}.copy h1{width:min(97%,455px);margin:0 0 18px -1.8%}.copy h2{text-wrap:balance;font-size:clamp(24px,6.65vw,34px)}.copy p{max-width:100%;font-size:16px}.actions{gap:15px;margin:22px 0 13px}.download{padding:13px 17px;font-size:18px;gap:9px}.play{gap:7px}.play svg{width:32px;height:32px}.spec{font-size:14px}.mobile-copy{display:inline-flex;align-items:center;gap:7px;color:var(--ice);margin-top:16px}.strip{--gap:12px;grid-auto-columns:75%}.shot{font-size:20px}.step{gap:7px}.step button{width:36px;height:36px}.row h2{font-size:25px}section.wrap{padding:18px 0 30px}.note{font-size:15px}footer nav{gap:12px 19px}.note a{white-space:nowrap}}
 @media(max-width:375px){.actions{gap:12px}.download{padding:12px;font-size:16px}.play{font-size:15px}.brand{font-size:16px}.nav{gap:10px}.share{padding:4px 8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.traffic{margin:20px 0 0;width:fit-content;max-width:100%;font-size:15px;color:#cee0db;text-shadow:0 1px 5px #021212}
+.traffic summary{display:flex;align-items:center;gap:20px;cursor:pointer;list-style:none;min-height:44px;width:fit-content}
+.traffic summary::-webkit-details-marker{display:none}
+.traffic summary span{display:inline-flex;gap:9px;align-items:center}
+.traffic summary span+span{border-left:1px solid #a7c3bf66;padding-left:20px}
+.traffic svg{width:21px;height:21px;stroke:var(--ice);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.traffic strong{font:600 26px/1.1 Kanit,sans-serif;font-variant-numeric:tabular-nums;color:var(--paper)}
+.traffic summary:hover strong{color:var(--ice)}
+.traffic .more{width:15px;margin-left:-12px}
+.traffic[open] .more{transform:rotate(180deg)}
+.traffic .explain{margin-top:7px;border-left:2px solid var(--ice);padding:8px 14px;background:#07181ce6;font-size:14px;line-height:1.65;max-width:490px}
+.traffic a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.traffic{font-size:14px;margin-top:11px}.traffic summary{gap:12px;flex-wrap:wrap}.traffic summary span{gap:6px}.traffic summary span+span{padding-left:12px}.traffic svg{width:18px}.traffic strong{font-size:22px}.traffic .more{margin-left:-7px}}
 </style>
+<script src="stats.js" defer></script>
 </head>
 <body>
 <main>
@@ -47,10 +61,23 @@ dialog{width:max-content;max-width:94vw;padding:0;border:none;overflow:visible;b
 <h2>ถ้าซอมบี้บุกกรุงเทพฯ คุณจะรอดไหม?</h2>
 <p>ฝ่าประตูมิติ 100 ด่าน เจอบอสทุก 10 ด่าน<br>หรือชวนเพื่อนมาแข่ง 5 ต่อ 5 ผ่าน LAN ในเกม FPS ภาษาไทย</p>
 <div class="actions">
-<a class="download" href="https://github.com/thitidev11/DEADZONE/releases/download/v1.0.2/DEADZONE-1.0.2.msi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 4l9-1.3v8.5H1zm10.5-1.5L23 1v10.2H11.5zM1 12.8h9v8.5L1 20zm10.5 0H23V23l-11.5-1.5z"/></svg>ดาวน์โหลดฟรี</a>
+<a class="download" href="https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-1.0.3.msi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 4l9-1.3v8.5H1zm10.5-1.5L23 1v10.2H11.5zM1 12.8h9v8.5L1 20zm10.5 0H23V23l-11.5-1.5z"/></svg>ดาวน์โหลดฟรี</a>
 <button id="play" class="play"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M16 12v16l12-8z"/></svg>ดูตัวอย่างเกม</button>
 </div>
-<div class="spec">Windows x64 &nbsp;·&nbsp; รุ่น 1.0.2 &nbsp;·&nbsp; 28.0 MiB &nbsp;·&nbsp; <a href="https://github.com/thitidev11/DEADZONE/blob/main/INSTALL.md">สเปกและวิธีติดตั้ง</a></div>
+<div class="spec">Windows x64 &nbsp;·&nbsp; รุ่น 1.0.3 &nbsp;·&nbsp; 28.0 MiB &nbsp;·&nbsp; <a href="https://github.com/thitidev11/DEADZONE/blob/main/INSTALL.md">สเปกและวิธีติดตั้ง</a></div>
+<details class="traffic">
+<summary title="ดูรายละเอียดการนับ" aria-live="polite">
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><strong id="visits">–</strong> เข้าชม</span>
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg><strong id="downloads">–</strong> ดาวน์โหลด</span>
+<svg class="more" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+</summary>
+<div class="explain">
+<div id="breakdown"></div>
+รวมยอดดาวน์โหลดเกมทุกรุ่นจาก <a href="https://github.com/thitidev11/DEADZONE/releases">GitHub Releases</a> รวมการอัปเดตและการโหลดซ้ำ<br>
+ยอดเข้าชมเริ่ม 16 ธ.ค. 2569 ผ่าน <a href="https://visitorbadge.io/" rel="noreferrer">Visitor Badge</a> นับเป็นครั้ง โดยเว้น 30 นาทีต่อเบราว์เซอร์เมื่อบันทึกข้อมูลได้
+<div id="visitStatus"></div>
+</div>
+</details>
 <button class="mobile-copy" id="copy">คัดลอกลิงก์ไว้โหลดบนคอม</button>
 </div></div>
 <section id="scenes" class="wrap"><div class="row"><h2>ภาพจากเกม</h2><div class="step"><button aria-label="ภาพก่อนหน้า" id="prev" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m13 3-7 7 7 7"/></svg></button><button aria-label="ภาพถัดไป" id="next"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
