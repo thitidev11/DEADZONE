@@ -8,33 +8,51 @@
   const save = (key, value) => {
     try { localStorage.setItem('dz:' + key, JSON.stringify(value)) } catch {}
   }
-  async function request(url) {
+  async function request(url, cache = 'default') {
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), 8000)
     try {
-      const response = await fetch(url, {credentials:'omit', referrerPolicy:'no-referrer', signal:controller.signal})
+      const response = await fetch(url, {cache, credentials:'omit', referrerPolicy:'no-referrer', signal:controller.signal})
       if (!response.ok) throw Error('Stats unavailable')
       return await response.text()
     } finally { clearTimeout(timer) }
   }
   const count = n => Number.isSafeInteger(n) && n >= 0
+  const visitElement = byId('visits')
+  // The HTML includes a confirmed lower bound for first visits when the badge is unavailable.
+  const published = Number.parseInt(visitElement.textContent.replaceAll(',', ''),10)
+  const asOf = Date.parse(visitElement.dataset.asOf)
+  const baseline = count(published) && count(asOf) ? {total:published,time:asOf} : null
+  const stamp = new Intl.DateTimeFormat('th-TH', {
+    day:'numeric', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit', timeZone:'Asia/Bangkok'
+  })
+  function showVisits(value, saved) {
+    const label = (saved ? 'เครื่องหมาย + แสดงยอดที่ยืนยันได้ ณ ' : 'อัปเดตยอดเข้าชมเมื่อ ') + stamp.format(value.time) + ' น. ตามเวลาไทย'
+    visitElement.textContent = number(value.total) + (saved ? '+' : '')
+    visitElement.title = label
+    byId('visitStatus').textContent = label
+  }
   async function visits() {
     const key = 'visit-20261216'
     const old = read(key)
-    if (old && count(old.total)) {
-      byId('visits').textContent = number(old.total)
-      if (Date.now() >= old.time && Date.now() - old.time < 1800000) return
-    }
+    const valid = old && count(old.total) && count(old.time) && old.time <= Date.now()
+    const recent = valid && Date.now() - old.time < 1800000
+    const prior = valid && (!baseline || old.total >= baseline.total) ? old : baseline
+    if (prior) showVisits(prior, !recent || prior === baseline)
+    if (recent) return
     if (location.hostname !== 'thitidev11.github.io' || !/^\/DEADZONE\/(index\.html)?$/.test(location.pathname)) return
     try {
-      const svg = await request('https://api.visitorbadge.io/api/visitors?path=thitidev11.github.io%2FDEADZONE%2F20261216')
-      const match = svg.match(/aria-label="VISITORS:\s*([\d,]+)"/i)
+      // This endpoint counts a hit. Never retry it automatically on timeout or parse errors.
+      const svg = await request('https://api.visitorbadge.io/api/visitors?path=thitidev11.github.io%2FDEADZONE%2F20261216','no-store')
+      const match = svg.match(/(?:aria-label\s*=\s*["']|<title>)\s*VISITORS:\s*(\d{1,3}(?:,\d{3})+|\d+)\s*(?:["']|<\/title>)/i)
       const total = Number(match?.[1].replaceAll(',', ''))
       if (!count(total)) throw Error('Invalid badge')
-      save(key, {total, time:Date.now()})
-      byId('visits').textContent = number(total)
+      const current = {total, time:Date.now()}
+      save(key, current)
+      showVisits(current, false)
     } catch {
-      byId('visitStatus').textContent = old && count(old.total) ? 'ยอดเข้าชมเป็นค่าล่าสุดที่บันทึกไว้' : 'ยังอ่านยอดเข้าชมไม่ได้'
+      if (!prior) visitElement.textContent = 'รอข้อมูล'
+      byId('visitStatus').textContent = 'ยังดึงยอดใหม่ไม่ได้ ' + visitElement.title
     }
   }
   function showDownloads({play, setup, msi, lan}, cached) {
@@ -47,7 +65,9 @@
   async function downloads() {
     const old = read('downloads-v2')
     // Snapshot of the public API on 16 Dec 2026, for rate-limited visitors.
-    const prior = old && [old.play,old.setup,old.msi,old.lan].every(count) ? old : {play:0,setup:0,msi:20,lan:10}
+    const snapshot = {play:1,setup:2,msi:22,lan:11}
+    const prior = old && [old.play,old.setup,old.msi,old.lan].every(count)
+      && old.play + old.setup + old.msi + old.lan >= snapshot.play + snapshot.setup + snapshot.msi + snapshot.lan ? old : snapshot
     showDownloads(prior,true)
     let play = 0, setup = 0, msi = 0, lan = 0
     try {
@@ -75,9 +95,9 @@
   function start() {
     if (document.visibilityState !== 'visible') return
     document.removeEventListener('visibilitychange', start)
-    if (navigator.locks) navigator.locks.request('dz-page-visit',visits).catch(()=>{})
-    else visits()
     downloads()
+    if (navigator.locks) navigator.locks.request('dz-page-visit',visits).catch(visits)
+    else visits()
   }
   document.addEventListener('visibilitychange',start)
   start()
