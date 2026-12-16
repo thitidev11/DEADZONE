@@ -37,16 +37,19 @@
       byId('visitStatus').textContent = old && count(old.total) ? 'ยอดเข้าชมเป็นค่าล่าสุดที่บันทึกไว้' : 'ยังอ่านยอดเข้าชมไม่ได้'
     }
   }
-  function showDownloads({msi, lan}, cached) {
-    byId('downloads').textContent = number(msi + lan)
-    byId('breakdown').textContent = 'Windows ' + number(msi) + ' ครั้ง · LAN ' + number(lan) + ' ครั้ง' + (cached ? ' (ยอดที่บันทึกไว้)' : '')
+  function showDownloads({play, setup, msi, lan}, cached) {
+    byId('downloads').textContent = number(play + setup + msi + lan)
+    byId('breakdown').textContent = [
+      'Play.exe ' + number(play), 'Setup.exe ' + number(setup),
+      'MSI ' + number(msi), 'LAN ZIP ' + number(lan)
+    ].join(' ครั้ง · ') + ' ครั้ง' + (cached ? ' (ยอดที่บันทึกไว้)' : '')
   }
   async function downloads() {
-    const old = read('downloads')
+    const old = read('downloads-v2')
     // Snapshot of the public API on 16 Dec 2026, for rate-limited visitors.
-    const prior = old && count(old.msi) && count(old.lan) ? old : {msi:18,lan:9}
+    const prior = old && [old.play,old.setup,old.msi,old.lan].every(count) ? old : {play:0,setup:0,msi:20,lan:10}
     showDownloads(prior,true)
-    let msi = 0, lan = 0
+    let play = 0, setup = 0, msi = 0, lan = 0
     try {
       for (let page=1; ; page++) {
         const releases = JSON.parse(await request('https://api.github.com/repos/thitidev11/DEADZONE/releases?per_page=100&page=' + page))
@@ -55,15 +58,17 @@
           if (release.draft) continue
           for (const asset of release.assets) {
             if (!count(asset.download_count)) continue
+            if (/^DEADZONE-Play-\d+\.\d+\.\d+\.exe$/i.test(asset.name)) play += asset.download_count
+            if (/^DEADZONE-Setup-\d+\.\d+\.\d+\.exe$/i.test(asset.name)) setup += asset.download_count
             if (/^DEADZONE-\d+\.\d+\.\d+\.msi$/i.test(asset.name)) msi += asset.download_count
             if (/^DEADZONE-LAN-\d+\.\d+\.\d+\.zip$/i.test(asset.name)) lan += asset.download_count
           }
         }
         if (releases.length < 100) break
       }
-      if (msi+lan > 0) {
-        save('downloads',{msi,lan})
-        showDownloads({msi,lan},false)
+      if (play+setup+msi+lan > 0) {
+        save('downloads-v2',{play,setup,msi,lan})
+        showDownloads({play,setup,msi,lan},false)
       }
     } catch { /* Keep the labelled last successful count. */ }
   }

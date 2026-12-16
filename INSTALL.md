@@ -6,9 +6,11 @@
 
 | ต้องการทำอะไร | ดาวน์โหลดจาก GitHub Releases |
 | --- | --- |
-| เล่นบน Windows มีทางลัดบนเดสก์ท็อป เล่นเนื้อเรื่อง ฝึก แข่งกับบอต หรือเปิดห้อง LAN | [DEADZONE-1.0.3.msi](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-1.0.3.msi) |
+| เปิดเล่นได้ทันทีโดยไม่ติดตั้ง | [DEADZONE-Play-1.0.3.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Play-1.0.3.exe) · 28.7 MiB |
+| ติดตั้งพร้อมทางลัดบนเดสก์ท็อปและเมนู Start | [DEADZONE-Setup-1.0.3.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Setup-1.0.3.exe) · 28.1 MiB |
+| ใช้ Windows Installer โดยตรง ได้เกมชุดเดียวกับ Setup.exe | [DEADZONE-1.0.3.msi](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-1.0.3.msi) |
 | เปิดห้อง LAN แบบแตกไฟล์ หรือเล่นในเบราว์เซอร์โดยไม่ติดตั้งตัวเกม | [DEADZONE-LAN-1.0.3.zip](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-LAN-1.0.3.zip) |
-| เข้าห้องเพื่อนใน LAN | ใช้เบราว์เซอร์เปิดลิงก์จากเพื่อน ไม่ต้องโหลดสองไฟล์ข้างบน |
+| เข้าห้องเพื่อนใน LAN | ใช้เบราว์เซอร์เปิดลิงก์จากเพื่อน ไม่ต้องโหลดตัวเกม |
 | อ่านคู่มือพร้อมภาพแบบออฟไลน์ | [DEADZONE-Guide-TH.html](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Guide-TH.html) มีในทั้งสองชุดด้วย |
 
 เลือกโหลดตัวเกมเพียงชุดเดียวก็พอ หากลิงก์ตรงไม่ทำงาน เปิด [รุ่น 1.0.3](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3) เลื่อนถึง **Assets** กดชื่อไฟล์ที่ต้องการ หากเลือก **Code → Download ZIP** หรือ **Source code** ของ GitHub จะได้หน้าแนะนำ ภาพ และคู่มือเท่านั้น
@@ -34,26 +36,35 @@
 
 1. กด **Windows + I → ระบบ → เกี่ยวกับ** ดูรุ่น CPU, RAM และประเภทระบบ คลิก **ระบบ → ที่เก็บข้อมูล** เพื่อดูพื้นที่ว่าง
 2. กด **Ctrl + Shift + Esc → ประสิทธิภาพ → GPU** ดูรุ่นชิปกราฟิก หากลองผ่าน Edge ให้เปิด `edge://gpu` และตรวจบรรทัด **WebGL2** ว่าใช้ฮาร์ดแวร์ได้
-3. รุ่นติดตั้งใช้ [.NET Framework 4.8 ขึ้นไปที่มากับ Windows 11](https://learn.microsoft.com/en-us/dotnet/framework/install/on-windows-11) และ [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) หากขาด Runtime ให้เลือก **Evergreen Standalone Installer → x64** จาก Microsoft
+3. ทั้ง Play.exe และรุ่นติดตั้งใช้ [.NET Framework 4.8 ขึ้นไปที่มากับ Windows 11](https://learn.microsoft.com/en-us/dotnet/framework/install/on-windows-11) และ [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) หากขาด Runtime ให้เลือก **Evergreen Standalone Installer → x64** จาก Microsoft
 4. เฉพาะเครื่องที่เปิดห้อง LAN ต้องมี [Node.js](https://nodejs.org/en/download) เลือกสาย LTS ที่ยังได้รับการดูแล รุ่น 20 ขึ้นไป ตัวเกมไม่ได้รวม Runtime ทั้งสองตัวไว้ในไฟล์ดาวน์โหลด
 
 ## ตรวจสอบไฟล์ก่อนเปิด
 
-ตัวติดตั้งรุ่นนี้ไม่มีลายเซ็นดิจิทัลของผู้เผยแพร่ ใช้เฉพาะไฟล์จากบัญชี **thitidev11** และตรวจความครบถ้วนกับ [SHA256SUMS.txt](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS.txt) ของรุ่นเดียวกัน
+ไฟล์ EXE และ MSI รุ่นนี้ไม่มีลายเซ็นดิจิทัลของผู้เผยแพร่ ใช้เฉพาะไฟล์จากบัญชี **thitidev11** และเทียบค่า SHA-256 กับ [รายการสำหรับ Play.exe และ Setup.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS-EXE.txt) หรือ [รายการสำหรับ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS.txt) ของรุ่นเดียวกัน
 
 1. ใน File Explorer เปิดโฟลเดอร์ที่บันทึกไฟล์ คลิกขวาบนพื้นที่ว่างแล้วเลือก **Open in Terminal** เปิดแท็บ PowerShell
-2. ใช้คำสั่งสำหรับไฟล์ที่ดาวน์โหลด ตัวอย่างสำหรับตัวติดตั้ง Windows
+2. ใช้เฉพาะคำสั่งที่ตรงกับชื่อไฟล์ที่ดาวน์โหลด
 
 ```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-Play-1.0.3.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-Setup-1.0.3.exe
 Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-1.0.3.msi
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-LAN-1.0.3.zip
 ```
 
-3. ถ้าเลือก ZIP ให้เปลี่ยนชื่อท้ายคำสั่งเป็น `.\DEADZONE-LAN-1.0.3.zip` เทียบค่า **Hash** ให้ตรงครบ 64 ตัวกับบรรทัดชื่อเดียวกัน ตัวพิมพ์ใหญ่และเล็กมีค่าเท่ากัน
+3. เทียบค่า **Hash** ให้ตรงครบ 64 ตัวกับบรรทัดชื่อเดียวกัน ตัวพิมพ์ใหญ่และเล็กมีค่าเท่ากัน
 4. หากค่าไม่ตรง ไฟล์หายไป หรือ Windows แจ้งเตือน ให้หยุดเปิดไฟล์ ตรวจแหล่งที่มาและประวัติการป้องกันใน Windows Security ก่อน อย่าปิดระบบป้องกัน การตรวจแฮชยืนยันว่าไฟล์ตรงกับที่เผยแพร่เท่านั้น
+
+## โหลดแล้วเล่นด้วย Play.exe
+
+ดับเบิลคลิก **DEADZONE-Play-1.0.3.exe** บน Windows x64 เมื่อเปิดครั้งแรก ตัวเกมจะจัดเตรียมไฟล์ใน `%LOCALAPPDATA%\Thitidev\DEADZONE\Play` ครั้งต่อไปให้เปิดไฟล์ EXE เดิมได้เลย ตัวเกมจะตรวจและเติมไฟล์ที่ขาดให้เอง
+
+**การอัปเดต** หากใช้ปุ่มอัปเดตในเกมและยืนยันการติดตั้ง รุ่นใหม่จะเปิดผ่านทางลัดบน Windows ไฟล์ Play.exe เดิมยังเป็นรุ่นเดิม หากต้องการใช้แบบเปิดเล่นทันทีต่อ ให้ดาวน์โหลดไฟล์ Play.exe รุ่นใหม่จาก[หน้าเกม](https://thitidev11.github.io/DEADZONE/)
 
 ## ติดตั้งบน Windows
 
-1. ปิดเกมเดิมเมื่อจบแมตช์ ดับเบิลคลิก **DEADZONE-1.0.3.msi** รอ Windows Installer ทำงานเสร็จ ตัวติดตั้งใช้บัญชี Windows ปัจจุบัน
+1. ปิดเกมและเซิร์ฟเวอร์ LAN หลังจบแมตช์ ดับเบิลคลิก **DEADZONE-Setup-1.0.3.exe** แล้วยืนยันการติดตั้ง หากเครื่องมีรุ่นเดียวกันหรือใหม่กว่า โปรแกรมจะเสนอให้เปิดเกม ถ้าเลือก **DEADZONE-1.0.3.msi** ให้ดับเบิลคลิกเพื่อใช้ Windows Installer โดยตรง เลือกเพียงวิธีเดียวด้วยบัญชี Windows เดิม
 2. เปิด **DEADZONE** จากเดสก์ท็อปหรือเมนู Start ตรวจข้อความ **V1.0.3** ใต้โลโก้
 3. แตะรูปดินสอเหนือภาพตัวละคร ตั้งชื่อ แล้วเลือก **เนื้อเรื่อง → เลือกภารกิจเนื้อเรื่อง** หรือ **ภารกิจทีม → เริ่มเกม → สนามฝึก**
 4. ปุ่มขยายที่มุมขวาบนใช้สลับเต็มหน้าจอ เมื่อเข้าฉากแล้วคลิกในเกมหนึ่งครั้งเพื่อจับเมาส์ หมุนมุมมองได้รอบตัว กด **Esc** เพื่อกลับไปใช้เคอร์เซอร์
@@ -76,7 +87,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-1.0.3.msi
 
 หากอินเทอร์เน็ตขัดข้อง ให้เล่นออฟไลน์ต่อได้แล้วกดตรวจอีกครั้งเมื่อพร้อม หากการตรวจไฟล์ไม่ผ่าน ให้หยุดและตรวจสอบกับ [Releases ทางการ](https://github.com/thitidev11/DEADZONE/releases) ไฟล์ **DEADZONE-Update.txt** เป็นข้อมูลสำหรับแอป ไม่ต้องเปิดเอง ลายเซ็นของข้อมูลอัปเดตแยกจากลายเซ็นผู้เผยแพร่ของ Windows ซึ่งตัว MSI รุ่นนี้ยังไม่มี
 
-**ผู้เล่นผ่าน ZIP หรือ LAN** ปุ่มอัปเดตมีเฉพาะแอป Windows ที่ติดตั้งด้วย MSI ผู้เปิดเซิร์ฟเวอร์แบบ ZIP ให้หยุดเซิร์ฟเวอร์ก่อนแล้วแตก ZIP รุ่นใหม่ให้ครบชุด ผู้ร่วมเล่นเปิดลิงก์เดิมแล้วรีเฟรชหลังเจ้าห้องเปิดเซิร์ฟเวอร์ใหม่
+**ผู้เล่นผ่าน ZIP หรือ LAN** ใช้การอัปเดตตามวิธีที่เปิดห้อง ผู้เปิดเซิร์ฟเวอร์แบบ ZIP ให้หยุดเซิร์ฟเวอร์ก่อนแล้วแตก ZIP รุ่นใหม่ให้ครบชุด ผู้ร่วมเล่นเปิดลิงก์เดิมแล้วรีเฟรชหลังเจ้าห้องเปิดเซิร์ฟเวอร์ใหม่
 
 ## เซฟและถอนการติดตั้ง
 

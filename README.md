@@ -8,15 +8,17 @@
 
 ปี 2099 กลางกรุงเทพฯ ที่จมอยู่ใต้ฝน เสียงวิทยุจากชั้นใต้ดินเรียกชื่อคุณ ทั้งที่ช่องสัญญาณนั้นเงียบมาเก้าปีแล้ว ตามเสียงไปให้ถึงประตูมิติบานแรก แล้วค้นหาว่าเกิดอะไรขึ้นในการทดลองของ NOVA
 
-### [ดาวน์โหลดเกมสำหรับ Windows](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-1.0.3.msi)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
+### [เลือกดาวน์โหลดสำหรับ Windows](https://thitidev11.github.io/DEADZONE/)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
 
 | เลือกดาวน์โหลด | ขนาด | เหมาะสำหรับ |
 | --- | ---: | --- |
-| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-1.0.3.msi) | 28.0 MiB | ผู้เล่นทั่วไป มีทางลัด ตัวเปิดห้อง LAN และคู่มือ |
+| [โหลดแล้วเล่น · Play.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Play-1.0.3.exe) | 28.7 MiB | เปิดไฟล์เดียวเพื่อเล่นได้ทันที เกมเก็บไฟล์ที่จำเป็นไว้ในเครื่องเมื่อเปิดครั้งแรก |
+| [โหลดตัวติดตั้ง · Setup.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Setup-1.0.3.exe) | 28.1 MiB | ติดตั้งเกมพร้อมทางลัดบนเดสก์ท็อปและเมนู Start อัปเดตผ่านเกมได้ |
+| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-1.0.3.msi) | 28.0 MiB | ติดตั้งผ่าน Windows Installer โดยตรง ได้เกมชุดเดียวกับ Setup.exe |
 | [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-LAN-1.0.3.zip) | 28.4 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
 | [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Guide-TH.html) | 4.4 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
 
-> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS.txt) ก่อนเปิด
+> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ไฟล์ EXE และ MSI ยังไม่มีลายเซ็นผู้เผยแพร่ของ Windows โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256 ของ EXE](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS-EXE.txt) หรือ [SHA-256 ของ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS.txt) ก่อนเปิด
 
 ## มีอะไรใหม่ใน 1.0.3
 
