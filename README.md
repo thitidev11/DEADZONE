@@ -2,13 +2,15 @@
 
 # DEADZONE
 
-**เกม FPS ภาษาไทย · Windows x64 · เล่นฟรี · รุ่น 1.0.3**
+**เกม FPS ภาษาไทย · เว็บและ Windows x64 · เล่นฟรี · รุ่น 1.0.3**
 
 [หน้าเกมและตัวอย่าง 15 วินาที](https://thitidev11.github.io/DEADZONE/)　·　[ดูบน YouTube Shorts](https://youtube.com/shorts/yelLu3JyXuo)　·　[ดูบน Facebook Reels](https://www.facebook.com/reel/1804885297270650/)
 
 ปี 2099 กลางกรุงเทพฯ ที่จมอยู่ใต้ฝน เสียงวิทยุจากชั้นใต้ดินเรียกชื่อคุณ ทั้งที่ช่องสัญญาณนั้นเงียบมาเก้าปีแล้ว ตามเสียงไปให้ถึงประตูมิติบานแรก แล้วค้นหาว่าเกิดอะไรขึ้นในการทดลองของ NOVA
 
-### [เลือกดาวน์โหลดสำหรับ Windows](https://thitidev11.github.io/DEADZONE/)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
+### [เล่นบนเว็บฟรี](https://thitidev11.github.io/DEADZONE/play/)　·　[เลือกดาวน์โหลดสำหรับ Windows](https://thitidev11.github.io/DEADZONE/)　·　[ชมภาพในเกม](GALLERY.md)　·　[คู่มือภาษาไทย](PLAY.md)　·　[ดูทุกรุ่น](https://github.com/thitidev11/DEADZONE/releases)
+
+**เล่นบนคอมพิวเตอร์ได้โดยไม่ต้องติดตั้ง** ครั้งแรกโหลดประมาณ 40 MB เลือกเนื้อเรื่อง สนามฝึก หรือภารกิจทีมกับบอต เซฟในเบราว์เซอร์แยกจากแอป Windows หากต้องการเปิดห้องกับเพื่อน ดู[คู่มือ LAN](LAN.md)
 
 | เลือกดาวน์โหลด | ขนาด | เหมาะสำหรับ |
 | --- | ---: | --- |
@@ -18,7 +20,7 @@
 | [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-LAN-1.0.3.zip) | 28.4 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
 | [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/DEADZONE-Guide-TH.html) | 4.4 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
 
-> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้มีเพียงเอกสารกับภาพประกอบ ไฟล์ EXE และ MSI ยังไม่มีลายเซ็นผู้เผยแพร่ของ Windows โปรดอ่าน[วิธีตรวจไฟล์](INSTALL.md) และเทียบ [SHA-256 ของ EXE](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS-EXE.txt) หรือ [SHA-256 ของ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS.txt) ก่อนเปิด
+> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.0.3) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้รวมเว็บไซต์ เกมสำหรับเบราว์เซอร์ ภาพและคู่มือ ไฟล์ EXE และ MSI ยังไม่มีลายเซ็นผู้เผยแพร่ของ Windows โปรดอ่าน[คำแนะนำเมื่อพบ SmartScreen และวิธีตรวจไฟล์](INSTALL.md#smartscreen) และเทียบ [SHA-256 ของ EXE](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS-EXE.txt) หรือ [SHA-256 ของ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.0.3/SHA256SUMS.txt) ก่อนเปิด
 
 ## มีอะไรใหม่ใน 1.0.3
 
