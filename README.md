@@ -2,7 +2,7 @@
 
 # DEADZONE
 
-**เกม FPS ภาษาไทย · เว็บและ Windows x64 · เล่นฟรี · รุ่น 1.1.0**
+**เกม FPS ภาษาไทย · เว็บและ Windows x64 · เล่นฟรี · รุ่น 1.2.0**
 
 [หน้าเกมและตัวอย่าง 15 วินาที](https://thitidev11.github.io/DEADZONE/)　·　[ดูบน YouTube Shorts](https://youtube.com/shorts/yelLu3JyXuo)　·　[ดูบน Facebook Reels](https://www.facebook.com/reel/1804885297270650/)
 
@@ -14,20 +14,21 @@
 
 | เลือกดาวน์โหลด | ขนาด | เหมาะสำหรับ |
 | --- | ---: | --- |
-| [โหลดแล้วเล่น · Play.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/DEADZONE-Play-1.1.0.exe) | 28.7 MiB | เปิดไฟล์เดียวเพื่อเล่นได้ทันที เกมเก็บไฟล์ที่จำเป็นไว้ในเครื่องเมื่อเปิดครั้งแรก |
-| [โหลดตัวติดตั้ง · Setup.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/DEADZONE-Setup-1.1.0.exe) | 28.1 MiB | ติดตั้งเกมพร้อมทางลัดบนเดสก์ท็อปและเมนู Start อัปเดตผ่านเกมได้ |
-| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/DEADZONE-1.1.0.msi) | 28.0 MiB | ติดตั้งผ่าน Windows Installer โดยตรง ได้เกมชุดเดียวกับ Setup.exe |
-| [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/DEADZONE-LAN-1.1.0.zip) | 28.4 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
-| [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/DEADZONE-Guide-TH.html) | 4.4 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
+| [โหลดตัวติดตั้ง · Setup.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-Setup-1.2.0.exe) | 28.1 MiB | ติดตั้งเกมพร้อมทางลัดบนเดสก์ท็อปและเมนู Start อัปเดตผ่านเกมได้ |
+| [ตัวติดตั้ง Windows x64 · MSI](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-1.2.0.msi) | 28.0 MiB | ติดตั้งผ่าน Windows Installer โดยตรง ได้เกมชุดเดียวกับ Setup.exe |
+| [ชุดเล่นผ่านเบราว์เซอร์และเปิดห้อง LAN · ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-LAN-1.2.0.zip) | 28.4 MiB | ผู้ที่ต้องการแตกไฟล์แล้วเล่น |
+| [คู่มือภาษาไทยพร้อมภาพ · HTML](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-Guide-TH.html) | 4.4 MiB | ดาวน์โหลดเก็บไว้อ่านออฟไลน์ เปิดด้วย Edge หรือ Chrome |
 
-> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.1.0) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้รวมเว็บไซต์ เกมสำหรับเบราว์เซอร์ ภาพและคู่มือ ไฟล์ EXE และ MSI ยังไม่มีลายเซ็นผู้เผยแพร่ของ Windows โปรดอ่าน[คำแนะนำเมื่อพบ SmartScreen และวิธีตรวจไฟล์](INSTALL.md#smartscreen) และเทียบ [SHA-256 ของ EXE](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/SHA256SUMS-EXE.txt) หรือ [SHA-256 ของ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/SHA256SUMS.txt) ก่อนเปิด
+> เลือกโหลดเกมเพียงหนึ่งชุดจากตารางหรือ [Releases → Assets](https://github.com/thitidev11/DEADZONE/releases/tag/v1.2.0) เมนู **Code → Download ZIP** และไฟล์ **Source code** ที่ GitHub สร้างให้รวมเว็บไซต์ เกมสำหรับเบราว์เซอร์ ภาพและคู่มือ ไฟล์ EXE และ MSI ยังไม่มีลายเซ็นผู้เผยแพร่ของ Windows โปรดอ่าน[คำแนะนำเมื่อพบ SmartScreen และวิธีตรวจไฟล์](INSTALL.md#smartscreen) และเทียบ [SHA-256 ของ EXE](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/SHA256SUMS-EXE.txt) หรือ [SHA-256 ของ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/SHA256SUMS.txt) ก่อนเปิด
 
-## มีอะไรใหม่ใน 1.1.0
+## มีอะไรใหม่ใน 1.2.0
 
-- **บอสท้ายบท 10 ตัว** เปลี่ยนร่าง 3 ระยะ อ่านสัญญาณบนพื้น หลบให้ทัน แล้วยิงตอนเกราะเปิด
-- **ภารกิจทีม 5v5** บอตใช้ระเบิดควัน แฟลช และระเบิดทำลาย ช่วยคุ้มกันรีเลย์และแย่งจุดภารกิจ
-- **แมตช์ด่วน** รอบถัดไปมีเวลาซื้อ 6 วินาที กดเพิ่มเวลาอีก 8 วินาทีได้ครั้งเดียวต่อรอบ เปิดซื้อซ้ำอัตโนมัติได้ในร้าน
-- **เกรด SSS ครบ 100 ด่าน** เก็บ ◆ ผ่านโดยไม่ตาย และกำจัดด้วยคริติคอลอย่างน้อย 80% [วิธีรับมือบอสและเกณฑ์คะแนน](PLAY.md)
+- **บอสลับ Eclipse** เล่นด่าน 05 ซ้ำ เก็บเหรียญ ◆ ก่อนกำจัดศัตรูตัวสุดท้าย ชนะบอสแล้วข้ามประตูเพื่อปลดล็อก **Helios V** ในร้านเนื้อเรื่อง
+- **ภารกิจทีม 5v5** ดู Kill Cam กด Space เพื่อข้าม ดู MVP หลังจบเกม และลองเส้นทางเข้าจุดวางรีเลย์ที่ปรับใหม่ใน 4 สนาม
+- **แสงและที่กำบัง** เลือกคืนฝนตกหรือวงจรกลางวันและกลางคืนในตั้งค่าภาพ กระสุนบางชนิดยิงผ่านผ้าใบ ลังไม้ หรือแผ่นโลหะบางได้หนึ่งชั้น
+- **รางวัลรายวัน** รับได้สูงสุด 125 XP ซีซันต่อวัน รีเซ็ตเที่ยงคืนเวลาไทย กดเลขเวอร์ชันหน้าแรกเพื่อดูบันทึกแพตช์
+
+[อ่านวิธีเล่นพร้อมรายละเอียด](PLAY.md) · [บันทึกการอัปเดต](https://github.com/thitidev11/DEADZONE/releases/tag/v1.2.0)
 
 ### ปุ่มร้านค้าและคลังอุปกรณ์
 
@@ -45,9 +46,9 @@
 
 ## อัปเดตจากในเกม
 
-**ผู้เล่น Windows รุ่นติดตั้ง 1.0.1 ถึง 1.0.3** เปิดเกมแล้วกด **ตรวจอัปเดต → ดาวน์โหลดอัปเดต → ปิดเกมและติดตั้ง** เปิดทางลัดเดิม แล้วดูว่าใต้โลโก้ขึ้น **v1.1.0**
+**ผู้เล่น Windows รุ่นติดตั้ง 1.0.1 ถึง 1.1.0** เปิดเกมแล้วกด **ตรวจอัปเดต → ดาวน์โหลดอัปเดต → ปิดเกมและติดตั้ง** เปิดทางลัดเดิม แล้วดูว่าใต้โลโก้ขึ้น **v1.2.0**
 
-**ผู้เล่น Windows รุ่น 1.0.0** ปิดเกมแล้วติดตั้ง [รุ่น 1.1.0](https://github.com/thitidev11/DEADZONE/releases/download/v1.1.0/DEADZONE-1.1.0.msi) ทับครั้งเดียวด้วยบัญชีเดิม เซฟและทางลัดยังอยู่ที่เดิม
+**ผู้เล่น Windows รุ่น 1.0.0** ปิดเกมแล้วติดตั้ง [รุ่น 1.2.0](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-1.2.0.msi) ทับครั้งเดียวด้วยบัญชีเดิม เซฟและทางลัดยังอยู่ที่เดิม
 
 **ผู้เปิดห้องจาก ZIP** หยุดเซิร์ฟเวอร์เดิม แตก ZIP ชุดใหม่ให้ครบ แล้วเปิด **Play-LAN.cmd** ให้เพื่อนรีเฟรชหน้าเกม [ดูขั้นตอนการอัปเดตแต่ละแบบ](INSTALL.md)
 

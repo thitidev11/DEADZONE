@@ -64,8 +64,8 @@
   }
   async function downloads() {
     const old = read('downloads-v2')
-    // Snapshot of the public API on 16 Dec 2026, for rate-limited visitors.
-    const snapshot = {play:1,setup:2,msi:22,lan:11}
+    // Snapshot of the public API on 23 Dec 2026, for rate-limited visitors.
+    const snapshot = {play:18,setup:18,msi:46,lan:31}
     const prior = old && [old.play,old.setup,old.msi,old.lan].every(count)
       && old.play + old.setup + old.msi + old.lan >= snapshot.play + snapshot.setup + snapshot.msi + snapshot.lan ? old : snapshot
     showDownloads(prior,true)
