@@ -1,4 +1,4 @@
-# ดาวน์โหลดและติดตั้ง DEADZONE 1.2.0
+# ดาวน์โหลดและติดตั้ง DEADZONE 1.2.1
 
 [หน้าเกม](README.md) · [คู่มือเล่น](PLAY.md) · [ตั้งห้อง LAN](LAN.md) · [สิทธิ์ใช้งาน](https://github.com/thitidev11/DEADZONE/blob/main/LICENSE)
 
@@ -12,7 +12,7 @@
 
 ## SmartScreen
 
-เมื่อ Windows ขึ้นข้อความ **Windows protected your PC** ให้กด **Don't run** แล้วเลือก **[เล่นบนเว็บ](https://thitidev11.github.io/DEADZONE/play/)** ได้เลย โดยเปิดระบบป้องกันของ Windows ไว้ตามเดิม หากติดตั้งรุ่น 1.2.0 ไว้แล้ว เปิดจากทางลัด DEADZONE เดิมได้โดยไม่ต้องติดตั้งซ้ำ
+เมื่อ Windows ขึ้นข้อความ **Windows protected your PC** ให้กด **Don't run** แล้วเลือก **[เล่นบนเว็บ](https://thitidev11.github.io/DEADZONE/play/)** ได้เลย โดยเปิดระบบป้องกันของ Windows ไว้ตามเดิม หากติดตั้งรุ่น 1.2.1 ไว้แล้ว เปิดจากทางลัด DEADZONE เดิมได้โดยไม่ต้องติดตั้งซ้ำ
 
 ไฟล์ EXE และ MSI รุ่นนี้ยังไม่มีลายเซ็นผู้เผยแพร่ [Microsoft อธิบายว่า SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) อาจเตือนเมื่อยังมีข้อมูลความน่าเชื่อถือของไฟล์หรือผู้เผยแพร่ไม่เพียงพอ การเทียบ SHA-256 ช่วยตรวจว่าไฟล์ตรงกับรุ่นที่เผยแพร่ แต่ไม่รับประกันความปลอดภัย
 
@@ -20,13 +20,13 @@
 
 | ต้องการทำอะไร | ดาวน์โหลดจาก GitHub Releases |
 | --- | --- |
-| ติดตั้งพร้อมทางลัดบนเดสก์ท็อปและเมนู Start | [DEADZONE-Setup-1.2.0.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-Setup-1.2.0.exe) · 28.1 MiB |
-| ใช้ Windows Installer โดยตรง ได้เกมชุดเดียวกับ Setup.exe | [DEADZONE-1.2.0.msi](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-1.2.0.msi) |
-| เปิดห้อง LAN แบบแตกไฟล์ หรือเล่นในเบราว์เซอร์โดยไม่ติดตั้งตัวเกม | [DEADZONE-LAN-1.2.0.zip](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-LAN-1.2.0.zip) |
+| ติดตั้งพร้อมทางลัดบนเดสก์ท็อปและเมนู Start | [DEADZONE-Setup-1.2.1.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/DEADZONE-Setup-1.2.1.exe) · 28.0 MiB |
+| ใช้ Windows Installer โดยตรง ได้เกมชุดเดียวกับ Setup.exe | [DEADZONE-1.2.1.msi](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/DEADZONE-1.2.1.msi) |
+| เปิดห้อง LAN แบบแตกไฟล์ หรือเล่นในเบราว์เซอร์โดยไม่ติดตั้งตัวเกม | [DEADZONE-LAN-1.2.1.zip](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/DEADZONE-LAN-1.2.1.zip) |
 | เข้าห้องเพื่อนใน LAN | ใช้เบราว์เซอร์เปิดลิงก์จากเพื่อน ไม่ต้องโหลดตัวเกม |
-| อ่านคู่มือพร้อมภาพแบบออฟไลน์ | [DEADZONE-Guide-TH.html](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-Guide-TH.html) |
+| อ่านคู่มือพร้อมภาพแบบออฟไลน์ | [DEADZONE-Guide-TH.html](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/DEADZONE-Guide-TH.html) |
 
-เลือกโหลดตัวเกมเพียงชุดเดียวก็พอ หากลิงก์ตรงไม่ทำงาน เปิด [รุ่น 1.2.0](https://github.com/thitidev11/DEADZONE/releases/tag/v1.2.0) เลื่อนถึง **Assets** กดชื่อไฟล์ที่ต้องการ หากเลือก **Code → Download ZIP** หรือ **Source code** ของ GitHub จะได้ไฟล์เว็บไซต์รวมถึงเกมสำหรับเบราว์เซอร์ ภาพ และคู่มือ หากต้องการตัวติดตั้ง Windows ให้เลือกจาก **Assets**
+เลือกโหลดตัวเกมเพียงชุดเดียวก็พอ หากลิงก์ตรงไม่ทำงาน เปิด [รุ่น 1.2.1](https://github.com/thitidev11/DEADZONE/releases/tag/v1.2.1) เลื่อนถึง **Assets** กดชื่อไฟล์ที่ต้องการ หากเลือก **Code → Download ZIP** หรือ **Source code** ของ GitHub จะได้ไฟล์เว็บไซต์รวมถึงเกมสำหรับเบราว์เซอร์ ภาพ และคู่มือ หากต้องการตัวติดตั้ง Windows ให้เลือกจาก **Assets**
 
 ## สเปกขั้นต่ำโดยประมาณ
 
@@ -54,15 +54,15 @@
 
 ## ตรวจสอบไฟล์ก่อนเปิด
 
-ไฟล์ EXE และ MSI รุ่นนี้ไม่มีลายเซ็นดิจิทัลของผู้เผยแพร่ ใช้เฉพาะไฟล์จากบัญชี **thitidev11** และเทียบค่า SHA-256 กับ [รายการสำหรับ Setup.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/SHA256SUMS-EXE.txt) หรือ [รายการสำหรับ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/SHA256SUMS.txt) ของรุ่นเดียวกัน
+ไฟล์ EXE และ MSI รุ่นนี้ไม่มีลายเซ็นดิจิทัลของผู้เผยแพร่ ใช้เฉพาะไฟล์จากบัญชี **thitidev11** และเทียบค่า SHA-256 กับ [รายการสำหรับ Setup.exe](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/SHA256SUMS-EXE.txt) หรือ [รายการสำหรับ MSI และ ZIP](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/SHA256SUMS.txt) ของรุ่นเดียวกัน
 
 1. ใน File Explorer เปิดโฟลเดอร์ที่บันทึกไฟล์ คลิกขวาบนพื้นที่ว่างแล้วเลือก **Open in Terminal** เปิดแท็บ PowerShell
 2. ใช้เฉพาะคำสั่งที่ตรงกับชื่อไฟล์ที่ดาวน์โหลด
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-Setup-1.2.0.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-1.2.0.msi
-Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-LAN-1.2.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-Setup-1.2.1.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-1.2.1.msi
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-LAN-1.2.1.zip
 ```
 
 3. เทียบค่า **Hash** ให้ตรงครบ 64 ตัวกับบรรทัดชื่อเดียวกัน ตัวพิมพ์ใหญ่และเล็กมีค่าเท่ากัน
@@ -70,12 +70,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-LAN-1.2.0.zip
 
 ## ถ้าเล่นผ่าน Play.exe รุ่นเก่า
 
-ในรุ่น 1.2.0 ให้เปิดเกมเดิมแล้วเลือก **ตรวจอัปเดต** หรือดาวน์โหลด **Setup.exe** เพื่อใช้รุ่นติดตั้ง เปิดผ่านทางลัด DEADZONE หลังอัปเดต ไฟล์ Play.exe เดิมยังคงเป็นรุ่นเก่า หากต้องการเล่นทันทีโดยไม่ติดตั้ง ให้เลือก [เล่นบนเว็บ](https://thitidev11.github.io/DEADZONE/play/) ซึ่งใช้เซฟแยกจาก Windows
+ในรุ่น 1.2.1 ให้เปิดเกมเดิมแล้วเลือก **ตรวจอัปเดต** หรือดาวน์โหลด **Setup.exe** เพื่อใช้รุ่นติดตั้ง เปิดผ่านทางลัด DEADZONE หลังอัปเดต ไฟล์ Play.exe เดิมยังคงเป็นรุ่นเก่า หากต้องการเล่นทันทีโดยไม่ติดตั้ง ให้เลือก [เล่นบนเว็บ](https://thitidev11.github.io/DEADZONE/play/) ซึ่งใช้เซฟแยกจาก Windows
 
 ## ติดตั้งบน Windows
 
-1. ปิดเกมและเซิร์ฟเวอร์ LAN หลังจบแมตช์ ดับเบิลคลิก **DEADZONE-Setup-1.2.0.exe** แล้วยืนยันการติดตั้ง หากเครื่องมีรุ่นเดียวกันหรือใหม่กว่า โปรแกรมจะเสนอให้เปิดเกม ถ้าเลือก **DEADZONE-1.2.0.msi** ให้ดับเบิลคลิกเพื่อใช้ Windows Installer โดยตรง เลือกเพียงวิธีเดียวด้วยบัญชี Windows เดิม
-2. เปิด **DEADZONE** จากเดสก์ท็อปหรือเมนู Start ตรวจข้อความ **V1.2.0** ใต้โลโก้
+1. ปิดเกมและเซิร์ฟเวอร์ LAN หลังจบแมตช์ ดับเบิลคลิก **DEADZONE-Setup-1.2.1.exe** แล้วยืนยันการติดตั้ง หากเครื่องมีรุ่นเดียวกันหรือใหม่กว่า โปรแกรมจะเสนอให้เปิดเกม ถ้าเลือก **DEADZONE-1.2.1.msi** ให้ดับเบิลคลิกเพื่อใช้ Windows Installer โดยตรง เลือกเพียงวิธีเดียวด้วยบัญชี Windows เดิม
+2. เปิด **DEADZONE** จากเดสก์ท็อปหรือเมนู Start ตรวจข้อความ **V1.2.1** ใต้โลโก้
 3. แตะรูปดินสอเหนือภาพตัวละคร ตั้งชื่อ แล้วเลือก **เนื้อเรื่อง → เลือกภารกิจเนื้อเรื่อง** หรือ **ภารกิจทีม → เริ่มเกม → สนามฝึก**
 4. ปุ่มขยายที่มุมขวาบนใช้สลับเต็มหน้าจอ เมื่อเข้าฉากแล้วคลิกในเกมหนึ่งครั้งเพื่อจับเมาส์ หมุนมุมมองได้รอบตัว กด **Esc** เพื่อกลับไปใช้เคอร์เซอร์
 5. เปิดโฟลเดอร์เกมด้วย **Windows + R** แล้ววาง `%LOCALAPPDATA%\DeadzoneBangkokGame` ในนี้มีคู่มือ **DEADZONE-Guide-TH.html** และตัวเปิดห้อง **Play-LAN.cmd**
@@ -86,9 +86,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\DEADZONE-LAN-1.2.0.zip
 
 ## อัปเดตเกมจากหน้าแรกบน Windows
 
-**มาจากรุ่นติดตั้ง 1.0.1 ถึง 1.1.0** เปิดเกมจากทางลัดเดิม กด **ตรวจอัปเดต** ข้างปุ่มเสียง แล้วทำตามขั้นตอนด้านล่าง หากเปิดเซิร์ฟเวอร์ LAN ไว้ ให้รอจบเกมแล้วหยุดเซิร์ฟเวอร์ก่อนติดตั้ง
+**มาจากรุ่นติดตั้ง 1.0.1 ถึง 1.2.0** เปิดเกมจากทางลัดเดิม กด **ตรวจอัปเดต** ข้างปุ่มเสียง แล้วทำตามขั้นตอนด้านล่าง หากเปิดเซิร์ฟเวอร์ LAN ไว้ ให้รอจบเกมแล้วหยุดเซิร์ฟเวอร์ก่อนติดตั้ง
 
-**มาจาก 1.0.0** ให้ปิดเกมและห้อง LAN หลังจบแมตช์ สำรองโปรไฟล์ แล้วติดตั้ง [DEADZONE-1.2.0.msi](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.0/DEADZONE-1.2.0.msi) ทับครั้งเดียวด้วยบัญชี Windows เดิม ไม่ต้องถอนรุ่น MSI เก่า ตรวจว่าใต้โลโก้ขึ้น v1.2.0 และมีปุ่มลูกศรวงกลมที่มุมขวาบน
+**มาจาก 1.0.0** ให้ปิดเกมและห้อง LAN หลังจบแมตช์ สำรองโปรไฟล์ แล้วติดตั้ง [DEADZONE-1.2.1.msi](https://github.com/thitidev11/DEADZONE/releases/download/v1.2.1/DEADZONE-1.2.1.msi) ทับครั้งเดียวด้วยบัญชี Windows เดิม ไม่ต้องถอนรุ่น MSI เก่า ตรวจว่าใต้โลโก้ขึ้น v1.2.1 และมีปุ่มลูกศรวงกลมที่มุมขวาบน
 
 1. **ตรวจรุ่น** เมื่อเปิดเกม แอปจะอ่านข้อมูลรุ่นล่าสุดจาก GitHub โดยไม่ส่งชื่อในเกมหรือเซฟ หากต้องการตรวจเอง กด **ตรวจอัปเดต** ข้างปุ่มเสียง จากนั้นปิดตัวเลือก **ตรวจอัปเดตเมื่อเปิดเกม** ได้ในหน้าต่างนี้
 2. **เลือกเวลาที่สะดวก** เมื่อมีรุ่นใหม่ ปุ่มจะแสดงหมายเลขรุ่น กดเพื่อดูขนาดไฟล์แล้วเลือก **ดาวน์โหลดอัปเดต** หรือ **ไว้ภายหลัง** เกมจะไม่บังคับออกจากแมตช์ การตรวจรุ่นอย่างเดียวไม่ดาวน์โหลดตัวติดตั้ง
