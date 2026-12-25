@@ -1,6 +1,6 @@
 # DEADZONE · ภาพจากเกม
 
-[หน้าเกม](README.md)　/　[ดาวน์โหลด 1.1.0](https://github.com/thitidev11/DEADZONE/releases/tag/v1.1.0)　/　[คู่มือผู้เล่น](PLAY.md)　/　[สนามทีมทั้ง 11 แห่ง](#team)
+[หน้าเกม](README.md)　/　[ดาวน์โหลด 1.2.4](https://github.com/thitidev11/DEADZONE/releases/tag/v1.2.4)　/　[คู่มือผู้เล่น](PLAY.md)　/　[สนามทีมทั้ง 12 แห่ง](#team)
 
 [![ผู้ติดเชื้อวิ่งข้ามถนนใต้ป้ายแยกกลางฝน](media/scenes/arrival.jpg)](media/scenes/arrival.jpg?raw=true)
 
@@ -64,7 +64,11 @@
 
 <a name="team"></a>
 
-## ภารกิจทีม · 11 สนาม
+## ภารกิจทีม · 12 สนาม
+
+[![สถานีสับราง มุมมองขณะเข้าห้องตั๋วในแมตช์ชิงรีเลย์](media/junction.jpg)](media/junction.jpg?raw=true)
+
+**12 · สถานีสับราง กรุงเทพฯ** ทางซ้ายไปตลาดเก่า ทางขวาไปท่าเรือ เปิดประตูสีส้มเพื่อเปลี่ยนจุดบุกจากกลางสถานี
 
 [![พระปรางค์วัดอรุณและลานภารกิจริมแม่น้ำยามเย็น](media/scenes/arun.jpg)](media/scenes/arun.jpg?raw=true)
 
@@ -98,4 +102,4 @@
 
 **กลับมาที่แยกกลางฝนพร้อมมะลิ** เมื่อถึง STORY LV 10 จะมีคู่หูตัวแรกคอยฟื้นพลังให้ระหว่างทาง [ดูวิธีเลือกคู่หูและใช้สกิล](PLAY.md)
 
-[ดาวน์โหลด DEADZONE](https://github.com/thitidev11/DEADZONE/releases/tag/v1.1.0)　·　[วิธีติดตั้ง](INSTALL.md)　·　[เครดิตภาพและโมเดล](THIRD-PARTY.md)　·　[© 2026 Thitidev](LICENSE)
+[ดาวน์โหลด DEADZONE](https://github.com/thitidev11/DEADZONE/releases/tag/v1.2.4)　·　[วิธีติดตั้ง](INSTALL.md)　·　[เครดิตภาพและโมเดล](THIRD-PARTY.md)　·　[© 2026 Thitidev](LICENSE)
